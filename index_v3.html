@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PLAVE - Personalized Learning App for Vietnam Education</title>
+    <link rel="stylesheet" href="styles_v3.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="navbar">
+        <nav class="nav-container">
+            <a href="index_v3.html" class="logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" width="36" height="36">
+                        <!-- Moon (Light side) -->
+                        <circle cx="50" cy="50" r="35" fill="#ffd700"/>
+                        
+                        <!-- Eclipse Shadow (Dark side) -->
+                        <circle cx="60" cy="50" r="35" fill="#1a1a2e" opacity="0.8"/>
+                        
+                        <!-- Glow effect -->
+                        <circle cx="50" cy="50" r="35" fill="none" stroke="#4a6bff" stroke-width="1" opacity="0.3"/>
+                    </svg>
+                </div>
+                <span>PLAVE</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#features" class="nav-link">Features</a></li>
+                <li><a href="#paths" class="nav-link">Paths</a></li>
+                <li><a href="#stats" class="nav-link">Impact</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <canvas id="canvas"></canvas>
+        </div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="badge">🚀 Welcome to PLAVE</div>
+                <h1 class="hero-title">
+                    Your Freedom to Learn
+                    <span class="gradient-text">Starts Here</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Personalized education tailored for you. Learn at your own pace, in your own way. 
+                    Join thousands of Vietnamese students discovering their potential.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary btn-lg">
+                        <span>Start Free Trial</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <button class="btn btn-secondary btn-lg" id="video-btn">
+                        <span>Watch Introduction</span>
+                        <i class="fas fa-video"></i>
+                    </button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <h3>50K+</h3>
+                        <p>Active Students</p>
+                    </div>
+                    <div class="stat">
+                        <h3>500+</h3>
+                        <p>Courses</p>
+                    </div>
+                    <div class="stat">
+                        <h3>4.9★</h3>
+                        <p>Rating</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-element element-1">
+                    <div class="element-content">
+                        <i class="fas fa-book-open"></i>
+                        <span>Learn</span>
+                    </div>
+                </div>
+                <div class="floating-element element-2">
+                    <div class="element-content">
+                        <i class="fas fa-chart-line"></i>
+                        <span>Progress</span>
+                    </div>
+                </div>
+                <div class="floating-element element-3">
+                    <div class="element-content">
+                        <i class="fas fa-trophy"></i>
+                        <span>Achieve</span>
+                    </div>
+                </div>
+                <div class="floating-element element-4">
+                    <div class="element-content">
+                        <i class="fas fa-users"></i>
+                        <span>Connect</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why PLAVE Stands Out</h2>
+                <p>Experience education reimagined for the modern learner</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card feature-card-1">
+                    <div class="feature-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>AI-Powered Learning</h3>
+                    <p>Smart algorithms adapt to your learning style, pace, and preferences in real-time</p>
+                    <div class="feature-badge">Advanced</div>
+                </div>
+                <div class="feature-card feature-card-2">
+                    <div class="feature-icon">
+                        <i class="fas fa-infinity"></i>
+                    </div>
+                    <h3>Unlimited Access</h3>
+                    <p>Explore 500+ courses across all subjects with lifetime access to materials</p>
+                    <div class="feature-badge">Premium</div>
+                </div>
+                <div class="feature-card feature-card-3">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Learn Anywhere</h3>
+                    <p>Seamless experience across all devices. Download and learn offline anytime</p>
+                    <div class="feature-badge">Mobile</div>
+                </div>
+                <div class="feature-card feature-card-4">
+                    <div class="feature-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>Verified Certificates</h3>
+                    <p>Earn industry-recognized certificates that boost your career prospects</p>
+                    <div class="feature-badge">Career</div>
+                </div>
+                <div class="feature-card feature-card-5">
+                    <div class="feature-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>Community Support</h3>
+                    <p>Connect with mentors and peers. Get help when you need it most</p>
+                    <div class="feature-badge">Social</div>
+                </div>
+                <div class="feature-card feature-card-6">
+                    <div class="feature-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>Fast Results</h3>
+                    <p>See measurable progress with our proven learning methodology</p>
+                    <div class="feature-badge">Results</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Learning Paths Section -->
+    <section id="paths" class="learning-paths">
+        <div class="container">
+            <div class="section-header">
+                <h2>Choose Your Learning Path</h2>
+                <p>Explore diverse subjects tailored for your goals</p>
+            </div>
+            <div class="paths-container">
+                <div class="path-card path-card-1">
+                    <div class="path-icon">
+                        <i class="fas fa-calculator"></i>
+                    </div>
+                    <h3>Mathematics</h3>
+                    <p>Master algebra, geometry, calculus and advanced problem-solving</p>
+                    <div class="path-meta">
+                        <span><i class="fas fa-book"></i> 45 Courses</span>
+                        <span><i class="fas fa-users"></i> 12K Students</span>
+                    </div>
+                    <button class="btn btn-outline">Explore</button>
+                </div>
+                <div class="path-card path-card-2">
+                    <div class="path-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Languages</h3>
+                    <p>Learn English, Chinese, Japanese with native speakers and immersive methods</p>
+                    <div class="path-meta">
+                        <span><i class="fas fa-book"></i> 38 Courses</span>
+                        <span><i class="fas fa-users"></i> 18K Students</span>
+                    </div>
+                    <button class="btn btn-outline">Explore</button>
+                </div>
+                <div class="path-card path-card-3">
+                    <div class="path-icon">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <h3>Science</h3>
+                    <p>Physics, Chemistry, Biology with interactive experiments and simulations</p>
+                    <div class="path-meta">
+                        <span><i class="fas fa-book"></i> 32 Courses</span>
+                        <span><i class="fas fa-users"></i> 8K Students</span>
+                    </div>
+                    <button class="btn btn-outline">Explore</button>
+                </div>
+                <div class="path-card path-card-4">
+                    <div class="path-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Technology</h3>
+                    <p>Web development, programming, AI and cutting-edge tech skills</p>
+                    <div class="path-meta">
+                        <span><i class="fas fa-book"></i> 52 Courses</span>
+                        <span><i class="fas fa-users"></i> 25K Students</span>
+                    </div>
+                    <button class="btn btn-outline">Explore</button>
+                </div>
+                <div class="path-card path-card-5">
+                    <div class="path-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Arts & Design</h3>
+                    <p>Creative expression through design, art, music and multimedia</p>
+                    <div class="path-meta">
+                        <span><i class="fas fa-book"></i> 28 Courses</span>
+                        <span><i class="fas fa-users"></i> 6K Students</span>
+                    </div>
+                    <button class="btn btn-outline">Explore</button>
+                </div>
+                <div class="path-card path-card-6">
+                    <div class="path-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3>Career Skills</h3>
+                    <p>Professional development, leadership and workplace success strategies</p>
+                    <div class="path-meta">
+                        <span><i class="fas fa-book"></i> 41 Courses</span>
+                        <span><i class="fas fa-users"></i> 15K Students</span>
+                    </div>
+                    <button class="btn btn-outline">Explore</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section id="stats" class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">50K+</div>
+                    <div class="stat-label">Active Learners</div>
+                    <div class="stat-bar"><div class="stat-fill" style="width: 85%"></div></div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">500+</div>
+                    <div class="stat-label">Quality Courses</div>
+                    <div class="stat-bar"><div class="stat-fill" style="width: 92%"></div></div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">4.9★</div>
+                    <div class="stat-label">Average Rating</div>
+                    <div class="stat-bar"><div class="stat-fill" style="width: 98%"></div></div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">95%</div>
+                    <div class="stat-label">Success Rate</div>
+                    <div class="stat-bar"><div class="stat-fill" style="width: 95%"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>Success Stories</h2>
+                <p>Hear from students who transformed their lives with PLAVE</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="avatar avatar-1">LN</div>
+                        <div class="testimonial-info">
+                            <h4>Linh Nguyen</h4>
+                            <p>High School Student</p>
+                        </div>
+                    </div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"PLAVE completely changed my approach to learning. The personalized recommendations helped me improve my math grades by 30% in just 3 months!"</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="avatar avatar-2">TM</div>
+                        <div class="testimonial-info">
+                            <h4>Tuan Minh</h4>
+                            <p>University Student</p>
+                        </div>
+                    </div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"The community support and mentorship on PLAVE is incredible. I found my study group and we're all progressing together. Highly recommended!"</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="avatar avatar-3">HT</div>
+                        <div class="testimonial-info">
+                            <h4>Huong Tran</h4>
+                            <p>Working Professional</p>
+                        </div>
+                    </div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"As a working professional, PLAVE's flexible learning schedule is perfect. I earned 3 certificates while maintaining my job. Best investment in myself!"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-premium">
+        <div class="cta-content">
+            <h2>Ready to Transform Your Learning?</h2>
+            <p>Join 50,000+ students already learning with PLAVE</p>
+            <div class="cta-buttons">
+                <button class="btn btn-primary btn-lg">
+                    <span>Start Free Trial</span>
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+                <button class="btn btn-white btn-lg" id="contact-btn">
+                    <span>Get in Touch</span>
+                    <i class="fas fa-envelope"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" width="32" height="32">
+                            <!-- Moon (Light side) -->
+                            <circle cx="50" cy="50" r="35" fill="#ffd700"/>
+                            
+                            <!-- Eclipse Shadow (Dark side) -->
+                            <circle cx="60" cy="50" r="35" fill="#ffffff" opacity="0.2"/>
+                            
+                            <!-- Glow effect -->
+                            <circle cx="50" cy="50" r="35" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.3"/>
+                        </svg>
+                        <span>PLAVE</span>
+                    </div>
+                    <p>Personalized Learning App for Vietnam Education</p>
+                    <p class="footer-tagline">Empowering young people with the freedom to learn</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#paths">Learning Paths</a></li>
+                        <li><a href="#stats">Impact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact & Social</h4>
+                    <ul>
+                        <li><a href="https://www.facebook.com/HaNguyenQuocTrung" target="_blank"><i class="fab fa-facebook"></i> Facebook</a></li>
+                        <li><a href="tel:0931089858"><i class="fas fa-phone"></i> 0931089858</a></li>
+                        <li><a href="mailto:hatrung25112004@gmail.com"><i class="fas fa-envelope"></i> Email</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-divider"></div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 PLAVE. All rights reserved. | Empowering Education in Vietnam</p>
+                <div class="footer-badges">
+                    <span class="badge-small">🏆 Award Winning</span>
+                    <span class="badge-small">✓ Verified</span>
+                    <span class="badge-small">🔒 Secure</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Video Modal -->
+    <div id="video-modal" class="video-modal">
+        <div class="video-modal-content">
+            <button class="video-modal-close">&times;</button>
+            <div class="video-container">
+                <video id="intro-video" width="100%" height="auto" controls>
+                    <source src="final_video.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </div>
+    </div>
+
+    <script src="script_v3.js"></script>
+</body>
+</html>
